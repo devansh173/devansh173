@@ -7,7 +7,7 @@
 </a>
 
 <p>
-  <a href="https://linkedin.com/in/devansh-bhargava"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="www.linkedin.com/in/devansh-bhargava-3a4182220"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:bdevansh173@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   
   <img src="https://komarev.com/ghpvc/?username=devansh173&style=for-the-badge&color=4f46e5&label=PROFILE+VIEWS" />
